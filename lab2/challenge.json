@@ -1,0 +1,9 @@
+{
+  "story": "A badly written wallet signed two payments with the same nonce k. Recover its private key.",
+  "public_key": "03d28a04362aa6861d6a7cb3c11a66d56705fe473b9b6727518d56c2cf6402f790",
+  "message_1": "Treasury wallet: send 10 to Sami",
+  "signature_1": "15d96397afbd27395b36215896982270cecdfba975f557cbb4240a509622116e4ef6027b3ab7582d0e7a9532e5ae49230e23d53c11d108f3a610ddfb2871d9fa",
+  "message_2": "Treasury wallet: send 25 to Imen",
+  "signature_2": "15d96397afbd27395b36215896982270cecdfba975f557cbb4240a509622116e0c06c8887f7c43f476c1162ea799db07e826667f05ada7a501885055621ece60",
+  "hash": "SHA-256 of the UTF-8 message; signatures are r||s, 32 bytes each, in hex"
+}

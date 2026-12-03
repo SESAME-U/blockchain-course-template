@@ -1,0 +1,67 @@
+{
+  "network": "hardhatOp",
+  "chainId": 31337,
+  "token": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "rows": [
+    {
+      "label": "1. deploy TradeToken",
+      "hash": "0x0c03b0d1ebcb4463a98a111b4c26ed760c3f2a8a52e6ca397ac64b30fb545b52",
+      "block": 1,
+      "seconds": 0,
+      "gasUsed": "1996491",
+      "gasPrice": "1260562500",
+      "executionFee": "2516701686187500",
+      "l1DataFee": "56717965137155",
+      "totalFee": "2573419651324655",
+      "op": "{\"l1GasUsed\":\"82660\",\"l1GasPrice\":\"10000000000\",\"l1BaseFeeScalar\":\"5227\",\"l1BlobBaseFee\":\"10000000000\",\"l1BlobBaseFeeScalar\":\"1014213\",\"operatorFeeScalar\":\"0\",\"operatorFeeConstant\":\"0\"}"
+    },
+    {
+      "label": "2. mint 1,000 TTT to me",
+      "hash": "0xfb663b82082d8605f27dd65b8a338e7690a9e1f1e0c1ca6171f7b32604e68625",
+      "block": 2,
+      "seconds": 0.002,
+      "gasUsed": "37415",
+      "gasPrice": "1256526931",
+      "executionFee": "47012955123365",
+      "l1DataFee": "1097845000000",
+      "totalFee": "48110800123365",
+      "op": "{\"l1GasUsed\":\"1600\",\"l1GasPrice\":\"10000000000\",\"l1BaseFeeScalar\":\"5227\",\"l1BlobBaseFee\":\"10000000000\",\"l1BlobBaseFeeScalar\":\"1014213\",\"operatorFeeScalar\":\"0\",\"operatorFeeConstant\":\"0\"}"
+    },
+    {
+      "label": "3. transfer 100 TTT (new holder)",
+      "hash": "0x638c7f256fd6bd5a54b8ef313bd1c16cff55bcf18e4db1ac4a2eda2440dd446e",
+      "block": 3,
+      "seconds": 0.002,
+      "gasUsed": "52041",
+      "gasPrice": "1251519629",
+      "executionFee": "65130333012789",
+      "l1DataFee": "1097845000000",
+      "totalFee": "66228178012789",
+      "op": "{\"l1GasUsed\":\"1600\",\"l1GasPrice\":\"10000000000\",\"l1BaseFeeScalar\":\"5227\",\"l1BlobBaseFee\":\"10000000000\",\"l1BlobBaseFeeScalar\":\"1014213\",\"operatorFeeScalar\":\"0\",\"operatorFeeConstant\":\"0\"}"
+    },
+    {
+      "label": "4. approve teammate 50 TTT",
+      "hash": "0x42b8b3a9a9deabe989a49b9c2a86ade19d7e07762db8e16963022c0afa269fa4",
+      "block": 4,
+      "seconds": 0.001,
+      "gasUsed": "46747",
+      "gasPrice": "1246539604",
+      "executionFee": "58271986868188",
+      "l1DataFee": "1097845000000",
+      "totalFee": "59369831868188",
+      "op": "{\"l1GasUsed\":\"1600\",\"l1GasPrice\":\"10000000000\",\"l1BaseFeeScalar\":\"5227\",\"l1BlobBaseFee\":\"10000000000\",\"l1BlobBaseFeeScalar\":\"1014213\",\"operatorFeeScalar\":\"0\",\"operatorFeeConstant\":\"0\"}"
+    },
+    {
+      "label": "5. transfer 1 TTT (again)",
+      "hash": "0x227855afec18d96c288515fa1e5db1290fd7e16102861e5f323dc1b9febe1186",
+      "block": 5,
+      "seconds": 0.001,
+      "gasUsed": "34929",
+      "gasPrice": "1241576755",
+      "executionFee": "43367034475395",
+      "l1DataFee": "1097845000000",
+      "totalFee": "44464879475395",
+      "op": "{\"l1GasUsed\":\"1600\",\"l1GasPrice\":\"10000000000\",\"l1BaseFeeScalar\":\"5227\",\"l1BlobBaseFee\":\"10000000000\",\"l1BlobBaseFeeScalar\":\"1014213\",\"operatorFeeScalar\":\"0\",\"operatorFeeConstant\":\"0\"}"
+    }
+  ]
+}

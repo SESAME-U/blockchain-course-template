@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tunis Trade Token</title>
+  <style>
+    :root { --ink: #121722; --muted: #5F677B; --line: #C5CAD6; --accent: #023E9A; --ok: #2E7D5B; --err: #B3372F; --bg: #F7F9FC; }
+    body { font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--bg); max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+    h1 { font-size: 28px; margin: 0 0 4px; } .muted { color: var(--muted); }
+    section { background: #FDFEFF; border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin: 16px 0; }
+    button { background: var(--accent); color: #FDFEFF; border: 0; border-radius: 8px; padding: 10px 18px; font: inherit; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: default; }
+    input { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; width: 100%; box-sizing: border-box; margin: 4px 0 12px; }
+    code, #account { font-family: ui-monospace, monospace; word-break: break-all; }
+    .ok { color: var(--ok); } .error { color: var(--err); }
+    #events { padding-left: 20px; } #events li { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <h1>Tunis Trade Token</h1>
+  <p class="muted">Lab 9 · Sepolia only · never use a wallet that holds real funds</p>
+  <section>
+    <button id="connect">Connect wallet</button>
+    <p>Account: <span id="account">not connected</span></p>
+    <p>Balance: <strong id="balance">…</strong></p>
+    <p id="status"></p>
+  </section>
+  <section>
+    <h2>Send tokens</h2>
+    <form id="transfer">
+      <label>To address<input id="to" placeholder="0x…" required></label>
+      <label>Amount<input id="amount" placeholder="12.5" required></label>
+      <button type="submit" id="send" disabled>Send</button>
+    </form>
+  </section>
+  <section>
+    <h2>Recent transfers</h2>
+    <ul id="events"><li>Connect to load.</li></ul>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

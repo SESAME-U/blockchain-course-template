@@ -1,0 +1,15 @@
+# Week 1 to 3
+pytest
+requests
+flask
+matplotlib
+# Week 2 and 6
+ecdsa
+coincurve
+bip-utils
+# Week 4 to 6
+python-bitcoinlib
+# Week 7 to 10
+web3
+slither-analyzer
+solc-select

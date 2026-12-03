@@ -1,0 +1,24 @@
+{
+  "name": "lab9",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Lab 9: an ERC-20 token, a minimal dApp and an AMM by hand",
+  "scripts": {
+    "test": "hardhat test",
+    "test:solidity": "hardhat test solidity",
+    "dev": "vite frontend --host"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.10",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@types/node": "^22.20.5",
+    "ethers": "^6.17.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.17.0",
+    "hardhat": "^3.22.0",
+    "typescript": "~6.0.3",
+    "viem": "^2.57.20",
+    "vite": "^7.3.8"
+  }
+}

@@ -1,0 +1,24 @@
+# Secrets: never commit these
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Lab outputs
+lab*/chain.json
+*.log
+
+# Node / Hardhat (weeks 7 to 10)
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+# Bitcoin regtest data (weeks 4 to 6)
+.bitcoin/

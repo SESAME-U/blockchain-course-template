@@ -1,0 +1,28 @@
+{
+  "name": "blockchain-et-cryptomonnaies",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "24" }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "forwardPorts": [5000, 5001, 5002, 8545, 18443, 5173],
+  "portsAttributes": {
+    "8545": { "label": "Hardhat node" },
+    "18443": { "label": "bitcoind regtest RPC" },
+    "5173": { "label": "dApp front end" }
+  },
+  "hostRequirements": { "cpus": 2 },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "NomicFoundation.hardhat-solidity"
+      ],
+      "settings": {
+        "python.testing.pytestEnabled": true,
+        "python.testing.pytestArgs": ["."]
+      }
+    }
+  }
+}

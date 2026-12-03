@@ -1,0 +1,62 @@
+{
+  "network": "hardhatMainnet",
+  "chainId": 31337,
+  "token": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "rows": [
+    {
+      "label": "1. deploy TradeToken",
+      "hash": "0x57da1645fc376b3389fca3d8034fa0bd91312edf892722922b0da4fb94f49150",
+      "block": 1,
+      "seconds": 0.002,
+      "gasUsed": "1996491",
+      "gasPrice": "1107421875",
+      "executionFee": "2210957806640625",
+      "l1DataFee": "0",
+      "totalFee": "2210957806640625"
+    },
+    {
+      "label": "2. mint 1,000 TTT to me",
+      "hash": "0x230b9bf15380764ef2ea159f20705dfa3c0f63ce684194acd7b274a3b1af1e40",
+      "block": 2,
+      "seconds": 0.003,
+      "gasUsed": "37415",
+      "gasPrice": "978206465",
+      "executionFee": "36599594887975",
+      "l1DataFee": "0",
+      "totalFee": "36599594887975"
+    },
+    {
+      "label": "3. transfer 100 TTT (new holder)",
+      "hash": "0xce8517fe590b6ea6ab36e37c333d44a0f1084c70ec77a0889d1ed1582d82ec84",
+      "block": 3,
+      "seconds": 0.002,
+      "gasUsed": "52041",
+      "gasPrice": "856083156",
+      "executionFee": "44551423521396",
+      "l1DataFee": "0",
+      "totalFee": "44551423521396"
+    },
+    {
+      "label": "4. approve teammate 50 TTT",
+      "hash": "0x6ae060b707fb23efcec5f9788da8b7d517776197955a32561e1a34856d269d8c",
+      "block": 4,
+      "seconds": 0.002,
+      "gasUsed": "46747",
+      "gasPrice": "749258393",
+      "executionFee": "35025582097571",
+      "l1DataFee": "0",
+      "totalFee": "35025582097571"
+    },
+    {
+      "label": "5. transfer 1 TTT (again)",
+      "hash": "0x193b91166d24b6ad010ee696c17145f91b593879b8ed3d8e05a2a8bed7e27c91",
+      "block": 5,
+      "seconds": 0.002,
+      "gasUsed": "34929",
+      "gasPrice": "655747034",
+      "executionFee": "22904588150586",
+      "l1DataFee": "0",
+      "totalFee": "22904588150586"
+    }
+  ]
+}

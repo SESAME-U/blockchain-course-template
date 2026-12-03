@@ -1,0 +1,44 @@
+{
+  "txid": "4f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c4b5a69788796a5b4c3d2e1f0",
+  "version": 2,
+  "locktime": 0,
+  "vin": [
+    {
+      "txid": "9a8b7c6d5e4f30211203f4e5d6c7b8a99a8b7c6d5e4f30211203f4e5d6c7b8a9",
+      "vout": 1,
+      "prevout": {
+        "scriptpubkey": "0020a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+        "scriptpubkey_asm": "OP_0 OP_PUSHBYTES_32 a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+        "scriptpubkey_type": "v0_p2wsh",
+        "scriptpubkey_address": "bc1q5xev84897crp3jfmfdwx6l50jzsm9s75uhmqwxgfjd9dcmt73ugqfqyjjc",
+        "value": 1000000000
+      },
+      "scriptsig": "",
+      "scriptsig_asm": "",
+      "witness": ["", "3044aa", "3044bb", "5221aa21bb21cc53ae"],
+      "is_coinbase": false,
+      "sequence": 4294967293,
+      "inner_witnessscript_asm": "OP_PUSHNUM_2 OP_PUSHBYTES_33 02cad5929a93767f8c09d3de36a43e9c418961973b3529660d3a8150c4cfdac024 OP_PUSHBYTES_33 02d695f6a1ddd6fc31cbfddbbfb227477d950060c03e7c012ce0000000000000000 OP_PUSHBYTES_33 03aa00000000000000000000000000000000000000000000000000000000000000 OP_PUSHNUM_3 OP_CHECKMULTISIG"
+    }
+  ],
+  "vout": [
+    {
+      "scriptpubkey": "0014aabbccddeeff00112233445566778899aabbccdd",
+      "scriptpubkey_asm": "OP_0 OP_PUSHBYTES_20 aabbccddeeff00112233445566778899aabbccdd",
+      "scriptpubkey_type": "v0_p2wpkh",
+      "scriptpubkey_address": "bc1q42aueh0wluqpzg3ng32kvaugnx4thrxac5gmsn",
+      "value": 250000000
+    },
+    {
+      "scriptpubkey": "0020b1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+      "scriptpubkey_asm": "OP_0 OP_PUSHBYTES_32 b1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+      "scriptpubkey_type": "v0_p2wsh",
+      "scriptpubkey_address": "bc1qk8ev84897crp3jfmfdwx6l50jzsm9s75uhmqwxgfjd9dcmt73ugqc6pc2k",
+      "value": 749998110
+    }
+  ],
+  "size": 380,
+  "weight": 755,
+  "fee": 1890,
+  "status": {"confirmed": true, "block_height": 900000, "block_hash": "0000000000000000000000000000000000000000000000000000000000000000", "block_time": 1750000000}
+}
